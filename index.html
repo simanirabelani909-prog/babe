@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Tshilidzi 💙</title>
+
+<style>
+* {margin:0; padding:0; box-sizing:border-box; font-family:'Segoe UI', sans-serif;}
+
+body {scroll-behavior:smooth;}
+
+/* NAV */
+nav {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  background: linear-gradient(to right,#004aad,#ffffff);
+  padding: 12px;
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  z-index:1000;
+}
+nav a {color:#004aad; font-weight:bold; text-decoration:none;}
+
+/* SECTIONS */
+section {
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:80px 20px;
+  position:relative;
+}
+
+/* TEXT */
+p {
+  max-width:750px;
+  text-align:center;
+  line-height:1.8;
+  margin:10px auto;
+  font-size:1.1rem;
+}
+
+/* BUTTON */
+button {
+  padding:12px 25px;
+  margin:10px;
+  border:none;
+  border-radius:10px;
+  background:#004aad;
+  color:white;
+  cursor:pointer;
+}
+button:hover {transform:scale(1.1);}
+
+/* BALLOONS */
+.balloon {
+  position:absolute;
+  width:40px;
+  height:60px;
+  background:#1e90ff;
+  border-radius:50%;
+  animation:float 10s infinite;
+}
+@keyframes float {
+  0%{transform:translateY(100vh);}
+  100%{transform:translateY(-120vh);}
+}
+
+/* HEARTS */
+.heart {
+  position:absolute;
+  font-size:20px;
+  animation:float 8s infinite;
+}
+
+/* COLORS */
+#home {
+  background: linear-gradient(135deg,#004aad,#89cff0,#ffffff);
+  color:white;
+}
+#birthday {background:white;}
+#love {background:linear-gradient(135deg,#ffdde1,#ffffff);}
+#iloveyou {background:#ffffff;}
+#achievements {background:linear-gradient(135deg,#c2e9fb,#ffffff);}
+#things {background:linear-gradient(135deg,#fbc2eb,#ffffff);}
+#proud {background:linear-gradient(135deg,#84fab0,#ffffff);}
+#myman {background:#ffffff;}
+
+/* IMAGES */
+img {
+  width:220px;
+  border-radius:15px;
+  margin:10px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* GRID */
+.grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(120px,1fr));
+  gap:15px;
+  max-width:900px;
+}
+.grid img {
+  width:100%;
+  height:160px;
+  object-fit:cover;
+  transition:0.3s;
+}
+.grid img:hover {
+  transform:scale(1.1);
+}
+
+/* BIG TEXT */
+.big-text {
+  font-size:3rem;
+  animation:pulse 2s infinite;
+}
+@keyframes pulse {
+  0%{transform:scale(1);}
+  50%{transform:scale(1.1);}
+  100%{transform:scale(1);}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#birthday">Birthday</a>
+<a href="#love">My Love</a>
+<a href="#iloveyou">I Love You</a>
+<a href="#achievements">Achievements</a>
+<a href="#things">Things</a>
+<a href="#proud">Proud</a>
+<a href="#myman">My Man</a>
+</nav>
+
+<!-- HOME -->
+<section id="home">
+<h1 class="big-text">🎈 Happy Birthday Tshilidzi 🎈</h1>
+<button onclick="go('birthday')"> I love you ❤️</button>
+
+<div class="balloon" style="left:10%"></div>
+<div class="balloon" style="left:25%"></div>
+<div class="balloon" style="left:40%"></div>
+<div class="balloon" style="left:60%"></div>
+<div class="balloon" style="left:80%"></div>
+</section>
+
+<!-- BIRTHDAY -->
+<section id="birthday">
+<h1>🎉 HAPPY BIRTHDAY MY LOVE 🎉</h1>
+<p>💙You make life so much better just by being in it. I feel so happy and safe when I am with you. You are the only man for me even though I’ve always been a little afraid of commitment. I love that I’m now willing to commit to you and I hope you feel the same. Thank you for making our life together so beautiful.</p>
+<button onclick="go('love')">Next 💙</button>
+
+<div class="balloon" style="left:20%"></div>
+<div class="balloon" style="left:70%"></div>
+</section>
+
+<!-- LOVE -->
+<section id="love">
+<h2>My Love ❤️</h2>
+<p>
+I just want to take a moment to tell you how much I truly love you. I love you just the way you are and there’s nothing I want to change about you because you are amazing just the way you are, my love. Can you please stay exactly as you are? Every day, I bless God for bringing you into my life. I am so, so proud of you and everything you have done so far. You have shown so much strength, patience, and resilience. Every time I think I couldn’t love you more, you prove me wrong. You’re my heart’s safest place. Only you can kiss me a thousand times a day and each kiss would feel like the first kiss I ever had in my life.
+</p>
+
+<img src="ecf421b1-bcc9-4bf2-aca1-6a6d004780c8.jpg">
+
+<button onclick="go('iloveyou')">Next 💙</button>
+</section>
+
+<!-- I LOVE YOU -->
+<section id="iloveyou">
+<h1 class="big-text">I LOVE YOU ❤️</h1>
+
+<div class="heart" style="left:20%">❤️</div>
+<div class="heart" style="left:40%">❤️</div>
+<div class="heart" style="left:60%">❤️</div>
+<div class="heart" style="left:80%">❤️</div>
+
+<button onclick="go('achievements')">Next 💙</button>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements">
+<h2>my Intelligent man 🌟</h2>
+<p>
+You have done so well i wonder why you forget it somwtimes Remember when you received email on your third year that you passed a test nga distinction? And the messages from your student tutees about how great a tutor you are? You have done so well in life, my love. Even now, it’s amazing. God really does show up with you baby boy every single day 
+</p>
+
+<img src="Screenshot_20230429-010510.png">
+
+<button onclick="go('things')">Next 💙</button>
+</section>
+
+<!-- THINGS -->
+<section id="things">
+<h2>Things I Love About You 💖</h2>
+<p>
+I love how you love other people, how smart you are, I love that you check in about my day, I love how patient you are, how you love your family. I love your strength and heart, I love how safe you make me feel, I love your random compliments.
+</p>
+
+<button onclick="go('proud')">Next 💙</button>
+</section>
+
+<!-- PROUD -->
+<section id="proud">
+<h2>I Am So Proud of You 💙</h2>
+<p>
+it hasn't been easy for your for the past 2 years but look at you! You are doing so well, and I’m proud of everything you have achieved. I pray this birthday marks the beginning of good news after good effort. May your faith grow deeper and your smile come easier. I’m praying that the light you share returns to you in beautiful ways and for a peace that doesn’t need perfect circumstances to stay. May it become your default setting.
+</p>
+
+<img src="03da36d9-5997-4d2c-a6e3-0d6c40d94aaa.jpg">
+
+<button onclick="go('myman')">Final Surprise 🎁</button>
+</section>
+
+<!-- MY MAN -->
+<section id="myman">
+<h2>💙 My Man 💙</h2>
+
+<div class="grid">
+<img src="IMG-20230701-WA0017.jpg">
+<img src="af28f835-4900-45d0-8922-903ca25f8b0b.jpg">
+<img src="IMG-20230904-WA0042.jpg">
+<img src="IMG-20230609-WA0009.jpg">
+<img src="IMG-20230411-WA0041.jpg">
+<img src="IMG-20230609-WA0009.jpg">
+<img src="IMG-20230904-WA0040.jpg">
+</div>
+
+<p>you mean a lot to me ❤️ can’t wait to see you</p>
+
+<button onclick="go('home')">Back Home 🎈</button>
+</section>
+
+<script>
+function go(section){
+document.getElementById(section).scrollIntoView({behavior:'smooth'});
+}
+</script>
+
+</body>
+</html>
